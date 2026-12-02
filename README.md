@@ -1,8 +1,3 @@
-# rob run offsets — kopia strony (GitHub Pages)
-
-Statyczna kopia 1:1 strony `vavadabablo.github.io/rob-run-offsets` wraz z danymi.
-Nie wymaga budowania ani Node — to same pliki HTML/JS/JSON.
-
 ## Struktura
 
 ```
