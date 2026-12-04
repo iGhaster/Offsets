@@ -1,12 +1,12 @@
 {
     "Game": "Rob Run",
-    "Dumped At": "2026-12-03 00:15",
+    "Dumped At": "2026-12-04 18:34",
     "Dumped With": "Il2CppDumper (metadata v39 build)",
     "Dumper Version": "39.1 (c01ns fork)",
     "Total Offsets": 330,
     "Offsets": {
         "battle_model_ti": {
-            "value": "136714424",
+            "value": "136615656",
             "note": ""
         },
         "battle_entities": {
@@ -154,7 +154,7 @@
             "note": "ShotInterpolationModel._lookDirection"
         },
         "weapon_descs_ti": {
-            "value": "136548384",
+            "value": "136442720",
             "note": "WeaponDescriptions TypeInfo"
         },
         "weapon_shot_cd": {
@@ -230,19 +230,19 @@
             "note": ""
         },
         "spread_fn": {
-            "value": "0x436BEF0",
+            "value": "0x4361190",
             "note": "ApplySpreadToShotDirection"
         },
         "spread_mul_x": {
-            "value": "0x436C084",
+            "value": "0x4361324",
             "note": "ApplySpreadToShotDirection, sx *= spread"
         },
         "spread_mul_y": {
-            "value": "0x436C0B2",
+            "value": "0x4361352",
             "note": "sy *= spread"
         },
         "recoil_upd": {
-            "value": "0xB2F240",
+            "value": "0xB248D0",
             "note": "SpriteRecoilModelUpdater.Update"
         },
         "cam_pos": {
@@ -338,7 +338,7 @@
             "note": ""
         },
         "updater_ti": {
-            "value": "136699872",
+            "value": "136601096",
             "note": ""
         },
         "updater_battle": {
@@ -378,7 +378,7 @@
             "note": ""
         },
         "slot_nick": {
-            "value": "0x20",
+            "value": "0x30",
             "note": ""
         },
         "str_len": {
@@ -442,7 +442,7 @@
             "note": "y +0x14, z +0x18, vx +0x1C, vz +0x20, ts +0x28"
         },
         "cmcore_ti": {
-            "value": "136233272",
+            "value": "136134616",
             "note": "CinemachineCore TypeInfo"
         },
         "il2_statics": {
@@ -474,11 +474,11 @@
             "note": "native Camera m_VerticalFOV"
         },
         "item_desc_ti": {
-            "value": "136888104",
+            "value": "136787784",
             "note": "InventoryItemDescriptions TypeInfo"
         },
         "slot_ti": {
-            "value": "136904008",
+            "value": "136803696",
             "note": "InventorySlot TypeInfo"
         },
         "desc_type": {
@@ -634,7 +634,7 @@
             "note": ""
         },
         "bc_click": {
-            "value": "0x1C8",
+            "value": "0x1C0",
             "note": "BattleCharacterModel.WeaponClickTickIndex"
         },
         "bc_reload": {
@@ -650,19 +650,19 @@
             "note": ""
         },
         "bc_vehicle": {
-            "value": "0x1D0",
+            "value": "0x1C8",
             "note": ""
         },
         "bc_arrest": {
-            "value": "0x258",
+            "value": "0x250",
             "note": ""
         },
         "bc_melee": {
-            "value": "0x290",
+            "value": "0x288",
             "note": ""
         },
         "bc_knock": {
-            "value": "0x2A0",
+            "value": "0x298",
             "note": ""
         },
         "ko_phase": {
@@ -1118,95 +1118,95 @@
             "note": ""
         },
         "rend_get_mats": {
-            "value": "0x627F8D0",
+            "value": "0x626DD10",
             "note": "Renderer.get_materials"
         },
         "rend_set_mats": {
-            "value": "0x6281F00",
+            "value": "0x6270340",
             "note": "Renderer.set_materials"
         },
         "rend_set_shared": {
-            "value": "0x62806D0",
+            "value": "0x626EB10",
             "note": "Renderer.set_sharedMaterial"
         },
         "mat_set_color": {
-            "value": "0x62A1770",
+            "value": "0x628F990",
             "note": "Material.set_color"
         },
         "mat_set_shader": {
-            "value": "0x62A20B0",
+            "value": "0x62902D0",
             "note": "Material.set_shader"
         },
         "shader_find": {
-            "value": "0x6284D30",
+            "value": "0x6272FA0",
             "note": "Shader.Find"
         },
         "mat_get_shader": {
-            "value": "0x62A16B0",
+            "value": "0x628F8D0",
             "note": "Material.get_shader"
         },
         "mat_set_int": {
-            "value": "0x629E620",
+            "value": "0x628C890",
             "note": "Material.SetInt"
         },
         "mat_set_color_name": {
-            "value": "0x629D750",
+            "value": "0x628B9C0",
             "note": "Material.SetColor"
         },
         "rend_bounds": {
-            "value": "0x6280C80",
+            "value": "0x626F0C0",
             "note": "Renderer.get_bounds"
         },
         "rend_enabled": {
-            "value": "0x6280D60",
+            "value": "0x626F1A0",
             "note": "Renderer.get_enabled"
         },
         "skin_bake": {
-            "value": "0x62B7DC0",
+            "value": "0x62A5FE0",
             "note": "SkinnedMeshRenderer.BakeMesh"
         },
         "skin_root": {
-            "value": "0x62B8A20",
+            "value": "0x62A6C40",
             "note": "SkinnedMeshRenderer.get_rootBone"
         },
         "mesh_ctor": {
-            "value": "0x62B5C20",
+            "value": "0x62A3E40",
             "note": "Mesh.ctor"
         },
         "mesh_readable": {
-            "value": "0x62B6420",
+            "value": "0x62A4640",
             "note": "Mesh.get_isReadable"
         },
         "mesh_vcount": {
-            "value": "0x62B6A80",
+            "value": "0x62A4CA0",
             "note": "Mesh.get_vertexCount"
         },
         "mesh_vstride": {
-            "value": "0x62AC9B0",
+            "value": "0x629ABD0",
             "note": "Mesh.GetVertexBufferStride"
         },
         "mesh_vptr": {
-            "value": "0x62AA2D0",
+            "value": "0x62984F0",
             "note": "Mesh.GetNativeVertexBufferPtr"
         },
         "mesh_iptr": {
-            "value": "0x62AA210",
+            "value": "0x6298430",
             "note": "Mesh.GetNativeIndexBufferPtr"
         },
         "mesh_iformat": {
-            "value": "0x62B62E0",
+            "value": "0x62A4500",
             "note": "Mesh.get_indexFormat"
         },
         "mesh_icount": {
-            "value": "0x62A8590",
+            "value": "0x62967B0",
             "note": "Mesh.GetIndexCount"
         },
         "comp_transform": {
-            "value": "0x62EBDF0",
+            "value": "0x62D9EF0",
             "note": "Component.get_transform"
         },
         "trs_matrix": {
-            "value": "0x633F140",
+            "value": "0x632C760",
             "note": "Transform.get_localToWorldMatrix"
         },
         "head_pos": {
@@ -1258,7 +1258,7 @@
             "note": "Dictionary.buckets"
         },
         "cham_ti": {
-            "value": "136309080",
+            "value": "136202992",
             "note": "RenderingUtils"
         },
         "cham_mat": {
@@ -1266,11 +1266,11 @@
             "note": "RenderingUtils.s_ErrorMaterial"
         },
         "cham_ctor": {
-            "value": "0x62A0990",
+            "value": "0x628EC00",
             "note": "Material.ctor(Shader)"
         },
         "cham_shared": {
-            "value": "0x62806D0",
+            "value": "0x626EB10",
             "note": "Renderer.set_sharedMaterial"
         },
         "cham_beard": {
@@ -1286,11 +1286,11 @@
             "note": "LodCharacterView.BristleRenderer"
         },
         "cham_upd": {
-            "value": "0x93E1E0",
+            "value": "0x9363D0",
             "note": "BattleEntitiesUpdater.Update"
         },
         "cham_custom": {
-            "value": "0x3673830",
+            "value": "0x36424F0",
             "note": "CharacterCustomizationView.Customize"
         },
         "cham_model": {
@@ -1302,7 +1302,7 @@
             "note": ""
         },
         "cham_queue": {
-            "value": "0x62A1FB0",
+            "value": "0x62901D0",
             "note": "Material.set_renderQueue"
         },
         "cham_mat_ti": {
