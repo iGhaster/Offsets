@@ -1,0 +1,1329 @@
+{
+    "Game": "Rob Run",
+    "Dumped At": "2026-12-10 12:53",
+    "Dumped With": "Il2CppDumper (metadata v39 build)",
+    "Dumper Version": "39.1 (c01ns fork)",
+    "Total Offsets": 330,
+    "Offsets": {
+        "battle_model_ti": {
+            "value": "136613320",
+            "note": ""
+        },
+        "battle_entities": {
+            "value": "144",
+            "note": ""
+        },
+        "battle_camera": {
+            "value": "856",
+            "note": ""
+        },
+        "battle_input": {
+            "value": "80",
+            "note": ""
+        },
+        "battle_party": {
+            "value": "1096",
+            "note": ""
+        },
+        "battle_loc": {
+            "value": "1288",
+            "note": ""
+        },
+        "loc_desc": {
+            "value": "16",
+            "note": ""
+        },
+        "loc_sector": {
+            "value": "24",
+            "note": ""
+        },
+        "party_list": {
+            "value": "24",
+            "note": ""
+        },
+        "party_by_ent": {
+            "value": "24",
+            "note": ""
+        },
+        "party_members": {
+            "value": "24",
+            "note": ""
+        },
+        "global_party": {
+            "value": "200",
+            "note": ""
+        },
+        "ui_party_members": {
+            "value": "56",
+            "note": ""
+        },
+        "battle_slots": {
+            "value": "584",
+            "note": ""
+        },
+        "slot_by_ent": {
+            "value": "24",
+            "note": ""
+        },
+        "char_private": {
+            "value": "16",
+            "note": "BattleCharacterModel.PrivateModel"
+        },
+        "priv_ctrl": {
+            "value": "728",
+            "note": ""
+        },
+        "private_random": {
+            "value": "536",
+            "note": "BattleCharacterPrivateModel.Random"
+        },
+        "private_spread": {
+            "value": "544",
+            "note": "BattleCharacterPrivateModel.WeaponSpreadArgsModel"
+        },
+        "random_seed": {
+            "value": "16",
+            "note": "RandomModel._seed"
+        },
+        "spread_radius": {
+            "value": "20",
+            "note": "WeaponSpreadArgsModel.Spread"
+        },
+        "spread_off_x": {
+            "value": "32",
+            "note": "WeaponSpreadArgsModel.ShotSpreadOffsetX"
+        },
+        "spread_off_y": {
+            "value": "36",
+            "note": "WeaponSpreadArgsModel.ShotSpreadOffsetY"
+        },
+        "spread_state": {
+            "value": "24",
+            "note": "WeaponSpreadArgsModel.StateSpread"
+        },
+        "state_min": {
+            "value": "16",
+            "note": "WeaponStateSpread.Min"
+        },
+        "state_max": {
+            "value": "20",
+            "note": "WeaponStateSpread.Max"
+        },
+        "item_weapon_fn": {
+            "value": "80",
+            "note": "InventoryItemDescription.WeaponFunc"
+        },
+        "weapon_spread_fn": {
+            "value": "112",
+            "note": "WeaponDescription.SpreadFunc"
+        },
+        "spread_value": {
+            "value": "32",
+            "note": "WeaponSpreadDescription.Value"
+        },
+        "shot_inc": {
+            "value": "64",
+            "note": "WeaponSpread.ShotInc"
+        },
+        "tick_dec": {
+            "value": "68",
+            "note": "WeaponSpread.TickDec"
+        },
+        "char_shot_args": {
+            "value": "248",
+            "note": "BattleCharacterModel.ShotArgsModel"
+        },
+        "shot_args_pos": {
+            "value": "16",
+            "note": "ShotArgsModel._position"
+        },
+        "shot_args_dir": {
+            "value": "24",
+            "note": "ShotArgsModel._direction"
+        },
+        "char_shot_interp": {
+            "value": "264",
+            "note": "BattleCharacterModel.ShotInterpolationModel"
+        },
+        "interp_pos": {
+            "value": "16",
+            "note": "ShotInterpolationModel._transform"
+        },
+        "interp_look": {
+            "value": "28",
+            "note": "ShotInterpolationModel._lookDirection"
+        },
+        "weapon_descs_ti": {
+            "value": "136448552",
+            "note": "WeaponDescriptions TypeInfo"
+        },
+        "weapon_shot_cd": {
+            "value": "32",
+            "note": "WeaponDescription.ShotCooldown"
+        },
+        "battle_shot_auto": {
+            "value": "504",
+            "note": ""
+        },
+        "battle_shot_single": {
+            "value": "512",
+            "note": ""
+        },
+        "shot_look": {
+            "value": "32",
+            "note": ""
+        },
+        "input_look": {
+            "value": "24",
+            "note": "BattleInputModel._lookDirection, yaw and pitch in radians"
+        },
+        "input_look_changed": {
+            "value": "50",
+            "note": ""
+        },
+        "input_shot_look": {
+            "value": "56",
+            "note": ""
+        },
+        "look_skip": {
+            "value": "11143398",
+            "note": ""
+        },
+        "shot_store_manual": {
+            "value": "11143757",
+            "note": ""
+        },
+        "shot_store_auto": {
+            "value": "11083031",
+            "note": ""
+        },
+        "shot_cur_xy_manual": {
+            "value": "11143696",
+            "note": ""
+        },
+        "shot_cur_z_manual": {
+            "value": "11143705",
+            "note": ""
+        },
+        "shot_prev_xy_manual": {
+            "value": "11143714",
+            "note": ""
+        },
+        "shot_prev_z_manual": {
+            "value": "11143723",
+            "note": ""
+        },
+        "shot_cur_xy_auto": {
+            "value": "11082961",
+            "note": ""
+        },
+        "shot_cur_z_auto": {
+            "value": "11082970",
+            "note": ""
+        },
+        "shot_prev_xy_auto": {
+            "value": "11082979",
+            "note": ""
+        },
+        "shot_prev_z_auto": {
+            "value": "11082988",
+            "note": ""
+        },
+        "spread_fn": {
+            "value": "70620096",
+            "note": "ApplySpreadToShotDirection"
+        },
+        "spread_mul_x": {
+            "value": "70620500",
+            "note": "ApplySpreadToShotDirection, sx *= spread"
+        },
+        "spread_mul_y": {
+            "value": "70620546",
+            "note": "sy *= spread"
+        },
+        "recoil_upd": {
+            "value": "11728544",
+            "note": "SpriteRecoilModelUpdater.Update"
+        },
+        "cam_pos": {
+            "value": "16",
+            "note": ""
+        },
+        "cam_fwd": {
+            "value": "60",
+            "note": ""
+        },
+        "cam_right": {
+            "value": "72",
+            "note": ""
+        },
+        "cam_up": {
+            "value": "84",
+            "note": ""
+        },
+        "world_entities": {
+            "value": "96",
+            "note": ""
+        },
+        "player": {
+            "value": "208",
+            "note": ""
+        },
+        "battle_characters": {
+            "value": "24",
+            "note": ""
+        },
+        "player_server": {
+            "value": "32",
+            "note": ""
+        },
+        "dict_entries": {
+            "value": "24",
+            "note": ""
+        },
+        "entry_key": {
+            "value": "8",
+            "note": ""
+        },
+        "entry_value": {
+            "value": "16",
+            "note": ""
+        },
+        "entry_size": {
+            "value": "24",
+            "note": ""
+        },
+        "arr_data": {
+            "value": "32",
+            "note": ""
+        },
+        "char_id": {
+            "value": "56",
+            "note": ""
+        },
+        "char_data": {
+            "value": "64",
+            "note": ""
+        },
+        "char_cfg": {
+            "value": "72",
+            "note": ""
+        },
+        "data_common": {
+            "value": "32",
+            "note": "BattleCharacterData.CommonData"
+        },
+        "common_role": {
+            "value": "32",
+            "note": "BattleCharacterCommonData.Role"
+        },
+        "cfg_physics": {
+            "value": "24",
+            "note": ""
+        },
+        "stand_len": {
+            "value": "28",
+            "note": ""
+        },
+        "replicated": {
+            "value": "96",
+            "note": ""
+        },
+        "repl_pos": {
+            "value": "16",
+            "note": ""
+        },
+        "prim_value": {
+            "value": "24",
+            "note": ""
+        },
+        "updater_ti": {
+            "value": "136598760",
+            "note": ""
+        },
+        "updater_battle": {
+            "value": "112",
+            "note": ""
+        },
+        "updater_global": {
+            "value": "120",
+            "note": ""
+        },
+        "view_updaters": {
+            "value": "56",
+            "note": ""
+        },
+        "view_content": {
+            "value": "168",
+            "note": ""
+        },
+        "content_value": {
+            "value": "24",
+            "note": ""
+        },
+        "cached_ptr": {
+            "value": "16",
+            "note": ""
+        },
+        "slots": {
+            "value": "584",
+            "note": ""
+        },
+        "slot_ents": {
+            "value": "24",
+            "note": ""
+        },
+        "slot_data": {
+            "value": "16",
+            "note": ""
+        },
+        "slot_nick": {
+            "value": "32",
+            "note": ""
+        },
+        "str_len": {
+            "value": "16",
+            "note": ""
+        },
+        "str_chars": {
+            "value": "20",
+            "note": ""
+        },
+        "gc_nsects": {
+            "value": "141281432",
+            "note": "Boehm GC_n_heap_sects"
+        },
+        "gc_sects": {
+            "value": "143150496",
+            "note": "GC_heap_sects {start, bytes}"
+        },
+        "gc_max_sects": {
+            "value": "81920",
+            "note": ""
+        },
+        "peb_ldr": {
+            "value": "24",
+            "note": ""
+        },
+        "ldr_list": {
+            "value": "32",
+            "note": ""
+        },
+        "mod_base": {
+            "value": "32",
+            "note": ""
+        },
+        "mod_size": {
+            "value": "48",
+            "note": ""
+        },
+        "mod_name_len": {
+            "value": "72",
+            "note": ""
+        },
+        "mod_name": {
+            "value": "80",
+            "note": ""
+        },
+        "ents_models": {
+            "value": "80",
+            "note": "BattleEntitiesModel._models"
+        },
+        "entity_client": {
+            "value": "32",
+            "note": "BattleCharacterEntityModel.ClientModel"
+        },
+        "client_set_move": {
+            "value": "48",
+            "note": "CharacterClientModel.SetMovement"
+        },
+        "set_move_x": {
+            "value": "16",
+            "note": "y +0x14, z +0x18, vx +0x1C, vz +0x20, ts +0x28"
+        },
+        "cmcore_ti": {
+            "value": "136133400",
+            "note": "CinemachineCore TypeInfo"
+        },
+        "il2_statics": {
+            "value": "184",
+            "note": "Il2CppClass.static_fields"
+        },
+        "cmcore_inst": {
+            "value": "8",
+            "note": "CinemachineCore.sInstance"
+        },
+        "cmcore_brains": {
+            "value": "16",
+            "note": "CinemachineCore.mActiveBrains"
+        },
+        "list_items": {
+            "value": "16",
+            "note": "List<T>._items"
+        },
+        "list_size": {
+            "value": "24",
+            "note": "List<T>._size"
+        },
+        "brain_cam": {
+            "value": "80",
+            "note": "CinemachineBrain.m_OutputCamera"
+        },
+        "cam_fov": {
+            "value": "368",
+            "note": "native Camera m_VerticalFOV"
+        },
+        "item_desc_ti": {
+            "value": "136791264",
+            "note": "InventoryItemDescriptions TypeInfo"
+        },
+        "slot_ti": {
+            "value": "136807160",
+            "note": "InventorySlot TypeInfo"
+        },
+        "desc_type": {
+            "value": "32",
+            "note": ""
+        },
+        "desc_rarity": {
+            "value": "48",
+            "note": ""
+        },
+        "desc_ammo_fn": {
+            "value": "104",
+            "note": ""
+        },
+        "desc_price_fn": {
+            "value": "120",
+            "note": ""
+        },
+        "desc_sell_fn": {
+            "value": "128",
+            "note": ""
+        },
+        "delegate_target": {
+            "value": "32",
+            "note": ""
+        },
+        "enum_list": {
+            "value": "16",
+            "note": ""
+        },
+        "w_containers": {
+            "value": "32",
+            "note": ""
+        },
+        "w_vehicles": {
+            "value": "88",
+            "note": ""
+        },
+        "w_cars": {
+            "value": "96",
+            "note": ""
+        },
+        "car_desc": {
+            "value": "120",
+            "note": ""
+        },
+        "w_static_loot": {
+            "value": "152",
+            "note": ""
+        },
+        "w_random_loot": {
+            "value": "160",
+            "note": ""
+        },
+        "w_cargos": {
+            "value": "200",
+            "note": ""
+        },
+        "w_safes": {
+            "value": "272",
+            "note": ""
+        },
+        "w_container_inv": {
+            "value": "360",
+            "note": ""
+        },
+        "w_grenades": {
+            "value": "416",
+            "note": ""
+        },
+        "w_events": {
+            "value": "608",
+            "note": ""
+        },
+        "w_cash": {
+            "value": "616",
+            "note": ""
+        },
+        "c_desc": {
+            "value": "24",
+            "note": ""
+        },
+        "c_pos": {
+            "value": "40",
+            "note": ""
+        },
+        "c_unlock": {
+            "value": "48",
+            "note": ""
+        },
+        "c_empty": {
+            "value": "56",
+            "note": ""
+        },
+        "c_drill": {
+            "value": "64",
+            "note": ""
+        },
+        "c_inv_id": {
+            "value": "36",
+            "note": ""
+        },
+        "cinv_inventory": {
+            "value": "24",
+            "note": ""
+        },
+        "veh_transform": {
+            "value": "40",
+            "note": ""
+        },
+        "veh_owner": {
+            "value": "64",
+            "note": ""
+        },
+        "veh_role": {
+            "value": "80",
+            "note": ""
+        },
+        "veh_cargo": {
+            "value": "232",
+            "note": ""
+        },
+        "veh_trunk": {
+            "value": "272",
+            "note": ""
+        },
+        "veh_type": {
+            "value": "280",
+            "note": ""
+        },
+        "veh_unowned": {
+            "value": "144",
+            "note": ""
+        },
+        "veh_rented": {
+            "value": "288",
+            "note": ""
+        },
+        "owner_pub": {
+            "value": "16",
+            "note": ""
+        },
+        "slot_pub": {
+            "value": "40",
+            "note": ""
+        },
+        "item_in_hands": {
+            "value": "368",
+            "note": "BattleCharacterModel.ItemInHandsModel"
+        },
+        "bc_sprint": {
+            "value": "328",
+            "note": ""
+        },
+        "bc_click": {
+            "value": "456",
+            "note": "BattleCharacterModel.WeaponClickTickIndex"
+        },
+        "bc_reload": {
+            "value": "344",
+            "note": ""
+        },
+        "bc_crouch": {
+            "value": "352",
+            "note": ""
+        },
+        "bc_armor": {
+            "value": "440",
+            "note": ""
+        },
+        "bc_vehicle": {
+            "value": "464",
+            "note": ""
+        },
+        "bc_arrest": {
+            "value": "600",
+            "note": ""
+        },
+        "bc_melee": {
+            "value": "656",
+            "note": ""
+        },
+        "bc_knock": {
+            "value": "672",
+            "note": ""
+        },
+        "ko_phase": {
+            "value": "24",
+            "note": ""
+        },
+        "ko_end": {
+            "value": "16",
+            "note": ""
+        },
+        "ko_surrender": {
+            "value": "112",
+            "note": ""
+        },
+        "cr_down": {
+            "value": "16",
+            "note": ""
+        },
+        "wr_state": {
+            "value": "16",
+            "note": ""
+        },
+        "mel_hit": {
+            "value": "16",
+            "note": ""
+        },
+        "inv_ent": {
+            "value": "16",
+            "note": ""
+        },
+        "arr_state": {
+            "value": "16",
+            "note": ""
+        },
+        "item_wrap": {
+            "value": "16",
+            "note": "ItemInHandsModel.Current"
+        },
+        "item_data": {
+            "value": "16",
+            "note": "EquipItemModel._data"
+        },
+        "ident_id": {
+            "value": "16",
+            "note": "Identified.Id"
+        },
+        "rdm_models": {
+            "value": "16",
+            "note": "ReadOnlyDictionaryModel._models (generic, dump prints 0x0)"
+        },
+        "dm_value": {
+            "value": "16",
+            "note": "DescriptionModel.Value (generic)"
+        },
+        "pm_data": {
+            "value": "16",
+            "note": "PrimitiveModel._data (generic)"
+        },
+        "w_loots": {
+            "value": "56",
+            "note": ""
+        },
+        "w_vloots": {
+            "value": "64",
+            "note": ""
+        },
+        "w_vtrunks": {
+            "value": "192",
+            "note": ""
+        },
+        "w_storage_by_inv": {
+            "value": "936",
+            "note": ""
+        },
+        "w_storage_inv": {
+            "value": "304",
+            "note": ""
+        },
+        "w_plot_by_inv": {
+            "value": "944",
+            "note": ""
+        },
+        "w_plot_inv": {
+            "value": "312",
+            "note": ""
+        },
+        "w_shelvings": {
+            "value": "328",
+            "note": ""
+        },
+        "w_loot_inv": {
+            "value": "352",
+            "note": ""
+        },
+        "w_vloot_inv": {
+            "value": "368",
+            "note": ""
+        },
+        "w_furn": {
+            "value": "544",
+            "note": ""
+        },
+        "w_furn_inv": {
+            "value": "552",
+            "note": ""
+        },
+        "w_bloot": {
+            "value": "568",
+            "note": ""
+        },
+        "w_bloot_inv": {
+            "value": "576",
+            "note": ""
+        },
+        "im_slots": {
+            "value": "24",
+            "note": "InventoryModel.Slots"
+        },
+        "ism_item": {
+            "value": "24",
+            "note": "InventorySlotModel.ItemModel"
+        },
+        "isi_data": {
+            "value": "16",
+            "note": "InventorySlotItemModel._data"
+        },
+        "desc_stack": {
+            "value": "52",
+            "note": ""
+        },
+        "desc_dur": {
+            "value": "144",
+            "note": ""
+        },
+        "desc_has_dur": {
+            "value": "148",
+            "note": ""
+        },
+        "ammo_base": {
+            "value": "32",
+            "note": ""
+        },
+        "ammo_mod_fn": {
+            "value": "40",
+            "note": ""
+        },
+        "isp_mod": {
+            "value": "32",
+            "note": ""
+        },
+        "dc_mod": {
+            "value": "16",
+            "note": "closure of InventoryItemDescriptions.New: sellPriceModifier"
+        },
+        "dc_ammo": {
+            "value": "56",
+            "note": "closure of InventoryItemDescriptions.New: ammo"
+        },
+        "lo_taken": {
+            "value": "16",
+            "note": ""
+        },
+        "slo_desc": {
+            "value": "24",
+            "note": ""
+        },
+        "rlo_item": {
+            "value": "24",
+            "note": ""
+        },
+        "rlo_desc": {
+            "value": "32",
+            "note": ""
+        },
+        "slod_fn": {
+            "value": "40",
+            "note": ""
+        },
+        "slod_pos": {
+            "value": "48",
+            "note": ""
+        },
+        "rlod_pos": {
+            "value": "36",
+            "note": ""
+        },
+        "loid_item_fn": {
+            "value": "32",
+            "note": ""
+        },
+        "loid_count": {
+            "value": "40",
+            "note": ""
+        },
+        "loid_dur": {
+            "value": "44",
+            "note": ""
+        },
+        "loot_tr": {
+            "value": "32",
+            "note": ""
+        },
+        "loot_role": {
+            "value": "56",
+            "note": ""
+        },
+        "tr_x": {
+            "value": "16",
+            "note": ""
+        },
+        "tr_y": {
+            "value": "24",
+            "note": ""
+        },
+        "tr_z": {
+            "value": "32",
+            "note": ""
+        },
+        "li_name": {
+            "value": "24",
+            "note": ""
+        },
+        "li_inv": {
+            "value": "48",
+            "note": ""
+        },
+        "vl_tr": {
+            "value": "32",
+            "note": ""
+        },
+        "vli_inv": {
+            "value": "24",
+            "note": ""
+        },
+        "vli_nick": {
+            "value": "48",
+            "note": ""
+        },
+        "vt_inv": {
+            "value": "32",
+            "note": ""
+        },
+        "vt_nick": {
+            "value": "64",
+            "note": ""
+        },
+        "lcd_cd_fn": {
+            "value": "40",
+            "note": ""
+        },
+        "lcd_pos": {
+            "value": "48",
+            "note": ""
+        },
+        "sb_desc": {
+            "value": "32",
+            "note": ""
+        },
+        "sb_empty": {
+            "value": "56",
+            "note": ""
+        },
+        "sbi_inv": {
+            "value": "24",
+            "note": ""
+        },
+        "lsd_pos": {
+            "value": "52",
+            "note": ""
+        },
+        "lsd_desc": {
+            "value": "24",
+            "note": ""
+        },
+        "pc_pos": {
+            "value": "56",
+            "note": ""
+        },
+        "pc_empty": {
+            "value": "64",
+            "note": ""
+        },
+        "pci_inv": {
+            "value": "24",
+            "note": ""
+        },
+        "sh_desc": {
+            "value": "24",
+            "note": ""
+        },
+        "sh_cargo": {
+            "value": "32",
+            "note": ""
+        },
+        "lshd_pos": {
+            "value": "32",
+            "note": ""
+        },
+        "lshd_desc": {
+            "value": "24",
+            "note": ""
+        },
+        "cim_slots": {
+            "value": "16",
+            "note": ""
+        },
+        "cis_cargo": {
+            "value": "16",
+            "note": ""
+        },
+        "cd_desc": {
+            "value": "32",
+            "note": ""
+        },
+        "cdsc_rare": {
+            "value": "32",
+            "note": ""
+        },
+        "fl_pos": {
+            "value": "24",
+            "note": ""
+        },
+        "fl_fid": {
+            "value": "80",
+            "note": ""
+        },
+        "sp_x": {
+            "value": "16",
+            "note": ""
+        },
+        "sp_y": {
+            "value": "24",
+            "note": ""
+        },
+        "sp_z": {
+            "value": "32",
+            "note": ""
+        },
+        "fli_name": {
+            "value": "24",
+            "note": ""
+        },
+        "fli_pages": {
+            "value": "40",
+            "note": ""
+        },
+        "ipm_inv": {
+            "value": "32",
+            "note": ""
+        },
+        "bl_desc": {
+            "value": "16",
+            "note": ""
+        },
+        "blod_ids": {
+            "value": "16",
+            "note": ""
+        },
+        "blod_pos": {
+            "value": "24",
+            "note": ""
+        },
+        "blei_inv": {
+            "value": "20",
+            "note": ""
+        },
+        "bli_pages": {
+            "value": "32",
+            "note": ""
+        },
+        "bli_nick": {
+            "value": "56",
+            "note": ""
+        },
+        "bli_desc": {
+            "value": "24",
+            "note": ""
+        },
+        "view_custom": {
+            "value": "184",
+            "note": "BattleCharacterEntityView.CustomizationView"
+        },
+        "cust_lods": {
+            "value": "32",
+            "note": "CharacterCustomizationView._lods"
+        },
+        "lod_beard": {
+            "value": "32",
+            "note": "LodCharacterView._beardSkinned"
+        },
+        "lod_brows": {
+            "value": "40",
+            "note": ""
+        },
+        "lod_lashes": {
+            "value": "48",
+            "note": ""
+        },
+        "lod_body": {
+            "value": "56",
+            "note": ""
+        },
+        "lod_hair": {
+            "value": "64",
+            "note": ""
+        },
+        "lod_bald": {
+            "value": "80",
+            "note": ""
+        },
+        "lod_bristle": {
+            "value": "104",
+            "note": ""
+        },
+        "lod_head": {
+            "value": "128",
+            "note": ""
+        },
+        "lod_strap": {
+            "value": "136",
+            "note": ""
+        },
+        "lod_bag": {
+            "value": "144",
+            "note": ""
+        },
+        "lod_mask": {
+            "value": "160",
+            "note": ""
+        },
+        "cust_body_mats": {
+            "value": "136",
+            "note": ""
+        },
+        "cust_head_mat": {
+            "value": "168",
+            "note": ""
+        },
+        "cust_hair_mats": {
+            "value": "144",
+            "note": ""
+        },
+        "cust_bald_mat": {
+            "value": "152",
+            "note": ""
+        },
+        "cust_bristle_mat": {
+            "value": "160",
+            "note": ""
+        },
+        "cust_brows_mat": {
+            "value": "120",
+            "note": ""
+        },
+        "rend_get_mats": {
+            "value": "103206128",
+            "note": "Renderer.get_materials"
+        },
+        "rend_set_mats": {
+            "value": "103215904",
+            "note": "Renderer.set_materials"
+        },
+        "rend_set_shared": {
+            "value": "103209712",
+            "note": "Renderer.set_sharedMaterial"
+        },
+        "mat_set_color": {
+            "value": "103345040",
+            "note": "Material.set_color"
+        },
+        "mat_set_shader": {
+            "value": "103347408",
+            "note": "Material.set_shader"
+        },
+        "shader_find": {
+            "value": "103227728",
+            "note": "Shader.Find"
+        },
+        "mat_get_shader": {
+            "value": "103344848",
+            "note": "Material.get_shader"
+        },
+        "mat_set_int": {
+            "value": "103332416",
+            "note": "Material.SetInt"
+        },
+        "mat_set_color_name": {
+            "value": "103328624",
+            "note": "Material.SetColor"
+        },
+        "rend_bounds": {
+            "value": "103211168",
+            "note": "Renderer.get_bounds"
+        },
+        "rend_enabled": {
+            "value": "103211392",
+            "note": "Renderer.get_enabled"
+        },
+        "skin_bake": {
+            "value": "103436768",
+            "note": "SkinnedMeshRenderer.BakeMesh"
+        },
+        "skin_root": {
+            "value": "103439936",
+            "note": "SkinnedMeshRenderer.get_rootBone"
+        },
+        "mesh_ctor": {
+            "value": "103428160",
+            "note": "Mesh.ctor"
+        },
+        "mesh_readable": {
+            "value": "103430208",
+            "note": "Mesh.get_isReadable"
+        },
+        "mesh_vcount": {
+            "value": "103431840",
+            "note": "Mesh.get_vertexCount"
+        },
+        "mesh_vstride": {
+            "value": "103390672",
+            "note": "Mesh.GetVertexBufferStride"
+        },
+        "mesh_vptr": {
+            "value": "103380720",
+            "note": "Mesh.GetNativeVertexBufferPtr"
+        },
+        "mesh_iptr": {
+            "value": "103380528",
+            "note": "Mesh.GetNativeIndexBufferPtr"
+        },
+        "mesh_iformat": {
+            "value": "103429888",
+            "note": "Mesh.get_indexFormat"
+        },
+        "mesh_icount": {
+            "value": "103373232",
+            "note": "Mesh.GetIndexCount"
+        },
+        "comp_transform": {
+            "value": "103649808",
+            "note": "Component.get_transform"
+        },
+        "trs_matrix": {
+            "value": "103989184",
+            "note": "Transform.get_localToWorldMatrix"
+        },
+        "head_pos": {
+            "value": "232",
+            "note": ""
+        },
+        "movement_view": {
+            "value": "32",
+            "note": ""
+        },
+        "move_transform": {
+            "value": "32",
+            "note": ""
+        },
+        "tr_hier": {
+            "value": "40",
+            "note": "TransformAccess hierarchy"
+        },
+        "bone_idx": {
+            "value": "48",
+            "note": "TransformAccess index"
+        },
+        "hier_list": {
+            "value": "24",
+            "note": "transform pointer array"
+        },
+        "hier_par": {
+            "value": "32",
+            "note": "parent index array"
+        },
+        "trs_size": {
+            "value": "48",
+            "note": ""
+        },
+        "hier_ptrs": {
+            "value": "48",
+            "note": "transform pointer per index"
+        },
+        "hier_cnt": {
+            "value": "40",
+            "note": "pointer to the uint32 node count"
+        },
+        "arr_len": {
+            "value": "24",
+            "note": "Il2CppArray.length"
+        },
+        "dict_buckets": {
+            "value": "16",
+            "note": "Dictionary.buckets"
+        },
+        "cham_ti": {
+            "value": "136210040",
+            "note": "RenderingUtils"
+        },
+        "cham_mat": {
+            "value": "136",
+            "note": "RenderingUtils.s_ErrorMaterial"
+        },
+        "cham_ctor": {
+            "value": "103341488",
+            "note": "Material.ctor(Shader)"
+        },
+        "cham_shared": {
+            "value": "103209712",
+            "note": "Renderer.set_sharedMaterial"
+        },
+        "cham_beard": {
+            "value": "16",
+            "note": "LodCharacterView._beard"
+        },
+        "cham_bald_r": {
+            "value": "88",
+            "note": "LodCharacterView.BaldRenderer"
+        },
+        "cham_bristle_r": {
+            "value": "112",
+            "note": "LodCharacterView.BristleRenderer"
+        },
+        "cham_upd": {
+            "value": "9694592",
+            "note": "BattleEntitiesUpdater.Update"
+        },
+        "cham_custom": {
+            "value": "56912256",
+            "note": "CharacterCustomizationView.Customize"
+        },
+        "cham_model": {
+            "value": "216",
+            "note": ""
+        },
+        "cham_color": {
+            "value": "208",
+            "note": ""
+        },
+        "cham_queue": {
+            "value": "103347152",
+            "note": "Material.set_renderQueue"
+        },
+        "cham_mat_ti": {
+            "value": "136286480",
+            "note": ""
+        },
+        "cham_skin_ti": {
+            "value": "136776448",
+            "note": ""
+        },
+        "cham_mesh_ti": {
+            "value": "136315328",
+            "note": ""
+        },
+        "cham_sex_ti": {
+            "value": "136580304",
+            "note": ""
+        },
+        "cham_res_ti": {
+            "value": "136258480",
+            "note": ""
+        }
+    }
+}
